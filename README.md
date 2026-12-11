@@ -12,7 +12,7 @@
 
 ---
 
-## 👨‍💻 About me
+##  About me.
 
 I turn raw data into clear, useful insights and practical business solutions.
 My work focuses on data preparation, analysis, reporting, and interactive dashboards.
