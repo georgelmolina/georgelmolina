@@ -2,12 +2,12 @@
 
 # Hi, I'm George 👋
 
-### Junior Data & BI Analyst · Bern, Switzerland 🇨🇭
+### Junior Data Engineer & BI Analyst. 
 
 [![GitHub](https://img.shields.io/badge/GitHub-georgelmolina-181717?style=for-the-badge&logo=github)](https://github.com/georgelmolina)
 [![Location](https://img.shields.io/badge/Bern-Switzerland-D52B1E?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Bern,+Switzerland)
 
-EU citizen · No sponsorship needed
+Concrete · Raw materials · Construction
 
 </div>
 
