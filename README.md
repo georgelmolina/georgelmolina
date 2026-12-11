@@ -77,7 +77,7 @@ My work focuses on data preparation, analysis, reporting, and interactive dashbo
 | :--- | :--- | :--- |
 | [Income Statement Project](https://github.com/georgelmolina/income_statement_project) | Python cleaning pipeline and Power BI P&L dashboard for a two-company group. | Python · Power BI |
 | [Concrete Delivery ETL Pipeline](https://github.com/georgelmolina/concrete-delivery-etl-pipeline) | Converts two unstructured Excel workbooks into one clean, anonymized delivery dataset. | Python · Excel |
-| [Consumption Data Pipeline](https://github.com/georgelmolina/consumption-data-pipeline) | Standardizes and merges consumption function and product dictionary. | Jupyter · Python |
+| [Consumption Data Pipeline](https://github.com/georgelmolina/consumption-data-pipeline) | Standardizes and merges consumption data using a shared cleaning function and product dictionary. | Jupyter · Python |
 | [Consumption & Product Preparation](https://github.com/georgelmolina/consumption_and_product_export_preparation) | Data preparation pipeline for independent consumption and product datasets. | Jupyter · Python |
 
 ---
