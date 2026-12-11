@@ -1,13 +1,11 @@
 <div align="center">
 
-# Hi, I'm George 👋
+#  Junior Data Engineer & BI Analyst.
 
-### Junior Data Engineer & BI Analyst. 
+### Concrete · Raw materials · Construction
 
 [![GitHub](https://img.shields.io/badge/GitHub-georgelmolina-181717?style=for-the-badge&logo=github)](https://github.com/georgelmolina)
 [![Location](https://img.shields.io/badge/Bern-Switzerland-D52B1E?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Bern,+Switzerland)
-
-Concrete · Raw materials · Construction
 
 </div>
 
