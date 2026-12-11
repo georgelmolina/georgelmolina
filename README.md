@@ -85,7 +85,7 @@ My work focuses on data preparation, analysis, reporting, and interactive dashbo
 
 <div align="center">
 
-**English** · **Spanish** · **German (A)**
+**🇬🇧** · **🇪🇸** · **🇩🇪(A)**
 
 </div>
 
