@@ -9,8 +9,6 @@
 </div>
 
 
----
-
 ##  About me.
 
 I turn raw data into clear, useful insights and practical business solutions.
