@@ -15,9 +15,7 @@
 
 <a href="recruiter.md"><img src="https://img.shields.io/badge/RECRUITER_VIEW-4C8C4A?style=for-the-badge&labelColor=4C8C4A" alt="Recruiter view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/georgelmolina?tab=repositories"><img src="https://img.shields.io/badge/IT_VIEW-D97706?style=for-the-badge&labelColor=D97706" alt="IT view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="business.md"><img src="https://img.shields.io/badge/BUSINESS_VIEW-2A7B9B?style=for-the-badge&labelColor=2A7B9B" alt="Business view"></a>
 
-</div>
-<br>
-<br>
+</div> <br>
 
 ---        
 <br>
