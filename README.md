@@ -1,100 +1,89 @@
-<div align="center">
-
-#  Junior Data Engineer & BI Analyst.
-
-### Concrete · Raw materials · Construction
-
-[![Location](https://img.shields.io/badge/Bern-Switzerland-D52B1E?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Bern,+Switzerland)
-
-</div>
-
-
-##  About me.
-
-I turn raw data into clear, useful insights and practical business solutions.
-My work focuses on data preparation, analysis, reporting, and interactive dashboards.
-
-- 📊 Building **Power BI** dashboards and data models
-- 🐍 Creating data pipelines and analytics workflows with **Python**
-- 🧮 Exploring data and defining metrics with **SQL**
-- 📈 Cleaning and transforming operational data in **Excel**
-
----
-
-## 🛠️ Tech stack
-
-### Tools
+<img src="assets/banner.jpg" width="100%">
 
 <div align="center">
 
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Anaconda Prompt](https://img.shields.io/badge/Anaconda_Prompt-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+# Junior Data Engineer
+
+#### L permit · EU citizen
+
+### Concrete · Cement & Aggregates · Construction
+
+### End-to-end pipelines, from messy, real business data to clean dashboards.
+<br>
+
+⬇️ Choose your view ⬇️<br>
+
+<a href="recruiter.md"><img src="https://img.shields.io/badge/RECRUITER_VIEW-4C8C4A?style=for-the-badge&labelColor=4C8C4A" alt="Recruiter view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/georgelmolina?tab=repositories"><img src="https://img.shields.io/badge/IT_VIEW-D97706?style=for-the-badge&labelColor=D97706" alt="IT view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="business.md"><img src="https://img.shields.io/badge/BUSINESS_VIEW-2A7B9B?style=for-the-badge&labelColor=2A7B9B" alt="Business view"></a>
 
 </div>
+<br>
+<br>
 
-### Languages
+---        
+<br>
 
-<div align="center">
+## Career at a glance & 3 key decisions
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=microsoft&logoColor=black)
+**2027 · next step**
 
-</div>
+- Looking to join a data, innovation or digitalisation team in concrete, its suppliers or construction.
 
-### AIs
+<br>
 
-<div align="center">
+🎯 **Decision:** turn what I learned on site into data projects.
 
-![Copilot](https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+💡 I'd seen the problems first-hand: orders, fleet and inventory running on messy data.
 
-</div>
+💡 A portfolio built on real data proves more than another certificate.
 
-### Others
+<br>
 
-<div align="center">
+**2026 · Portfolio**
 
-![Grammarly](https://img.shields.io/badge/Grammarly-027E6F?style=for-the-badge&logo=grammarly&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
-![Marktext](https://img.shields.io/badge/Marktext-24292F?style=for-the-badge&logo=markdown&logoColor=white)
+- Built 3 end-to-end projects on real, anonymized company data: Income Statement · Concrete Delivery · Consumption.
 
-</div>
+<br>
 
----
+**2024–2026 · Dispatch and operations**
 
-## 🚀 Featured projects
+- Supported order intake, order tracking and fleet dispatch.
+- Owned the purchase of two machines, a wheel loader and an excavator, plus a workshop van, two of them sourced abroad.
+- Managed consumables and workshop inventory: fuel, AdBlue, oils, additives and spare parts.
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [Income Statement Project](https://github.com/georgelmolina/income_statement_project) | Python cleaning pipeline and Power BI P&L dashboard for a two-company group. | Python · Power BI |
-| [Concrete Delivery ETL Pipeline](https://github.com/georgelmolina/concrete-delivery-etl-pipeline) | Converts two unstructured Excel workbooks into one clean, anonymized delivery dataset. | Python · Excel |
-| [Consumption Data Pipeline](https://github.com/georgelmolina/consumption-data-pipeline) | Standardizes and merges consumption data using a shared cleaning function and product dictionary. | Jupyter · Python |
-| [Consumption & Product Preparation](https://github.com/georgelmolina/consumption_and_product_export_preparation) | Data preparation pipeline for independent consumption and product datasets. | Jupyter · Python |
+<br>
 
----
+🎯 **Decision:** learn a business from the inside.
 
-## 🌍 Languages
+💡 The market wanted people with solid skills and hands-on experience with real, broken databases, not the generic, basic training detached from real problems that master's programmes and bootcamps had been selling since 2019.
 
-<div align="center">
+💡 I knew AI would change the sector radically.
 
-**🇬🇧** · **🇪🇸** · **🇩🇪(A)**
+<br>
 
-</div>
+**2021–2024 · Data studies & Ireland**
+
+- Product Assistant for a major payment processor, via Telus International, in Ireland.
+- Master's in Data Analytics.
+
+<br>
+
+🎯 **Decision:** train in data analytics.
+
+💡 I found out I could work with statistics outside academia.
+
+💡 The exam came once a year. With data, my progress depended on what I built, not on one exam.
+
+<br>
+
+**2018–2021 · Psychology period**
+
+- Co-therapist in family conflict resolution: keeping tense conversations calm and productive.
+- Prepared for Spain's clinical psychology specialist exam: 1 in 23 pass, one 4-hour attempt a year.
 
 ---
 
 <div align="center">
 
-### Let's connect
-
-Open to opportunities in **Data Analytics**, **Business Intelligence**, and **Reporting**.
-
-[![GitHub](https://img.shields.io/badge/View_my_work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/georgelmolina?tab=repositories)
+💬 **Languages** · English C1 · Deutsch A2 (studying daily) · Spanish native
 
 </div>
