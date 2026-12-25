@@ -8,7 +8,7 @@
 
 ### Concrete · Cement & Aggregates · Construction
 
-### End-to-end pipelines, from messy, real business data to clean dashboards.
+### ### End-to-end pipelines on real, messy business data, from raw records to clean dashboards. No sample datasets.
 <br>
 
 ⬇️ Choose your view ⬇️<br>
@@ -20,18 +20,22 @@
 ---        
 <br>
 
+<div align="center">
+
 ## Projects
 
-3 end-to-end projects on real, anonymized company data.
+Published with written permission.
 
-**Concrete Delivery** — Turns two unstructured Excel workbooks into one clean, anonymized delivery dataset.
-<!-- TODO: one line with a measured result -->
+</div>
 
-**Income Statement** — Python cleaning pipeline and Power BI P&L dashboard for a two-company group.
-<!-- TODO: one line with a measured result -->
+**Concrete Delivery**
+Two years of hand typed delivery notes, 9,012 loads and 762 customers, turned into one clean dataset and a Power BI model. It showed that the 16% of customers who load from more than one plant are 64.5% of the volume.
 
-**Consumption** — Standardizes and merges consumption data using a shared cleaning function and product dictionary.
-<!-- TODO: one line with a measured result -->
+**Income Statement**
+Three company owners were signing annual accounts they could not read on their own. A Python pipeline and a P&L dashboard replaced the printed statements, and revealed that the group's single margin hides two businesses: staff costs take 9% of turnover in one company and 36% in the other.
+
+**Consumption**
+19,843 production loads from three plants, each one checked against the normal range of its own product and plant. A badly dosed load caught after the concrete has cured means demolition, and the physical test only samples at random. 22% of loads carry an anomaly worth a second look.
 
 <br>
 
