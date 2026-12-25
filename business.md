@@ -4,7 +4,7 @@ Three projects built on real company data from a ready mix concrete group. Each 
 
 <a id="top"></a>
 
-<a href="#cd"><b>🧱 Concrete Deliveries</b></a> · <a href="#co"><b>🏗️ Consumption</b></a> · <a href="#is"><b>📒 Income Statement</b></a>
+<a href="#cd"><b>🧱 Concrete Deliveries</b></a> · <a href="#is"><b>📒 Income Statement</b></a> · <a href="#co"><b>🏗️ Consumption</b></a>
 
 ---
 
@@ -124,6 +124,104 @@ Said plainly, because a number used for a decision should come with its limits:
 
 ---
 
+<a id="is"></a>
+
+## 📒 Income Statement
+
+<a href="#is-why-this-existed-as-a-problem">Why this existed as a problem</a> · <a href="#is-the-situation-before">The situation before</a> · <a href="#is-what-changed">What changed</a> · <a href="#is-four-things-the-accounts-showed">Four things the accounts showed</a> · <a href="#is-what-this-cost-and-what-it-needs">What this cost, and what it needs</a> · <a href="#is-what-these-figures-are-and-are-not">What these figures are and are not</a>
+
+**The question this answers:** where does every euro of turnover actually go, in each of the two companies, and what does the group figure hide.
+
+| Net turnover | Companies | Accounts | P&L categories | Period |
+|:-:|:-:|:-:|:-:|:-:|
+| €15.3M | 2 | 93 | 14 | 2024–2025 |
+
+---
+
+<a id="is-why-this-existed-as-a-problem"></a>
+
+### Why this existed as a problem
+
+Three people own both companies in the group and are their legal directors. Under Spanish company law they personally sign the annual accounts every year, and are personally responsible for understanding what they sign.
+
+Only one of the three works in the office and handles accounting. The other two run the quarry and the concrete operation. They sign the same documents, carry the same legal exposure, and could not read them on their own.
+
+<a id="is-the-situation-before"></a>
+
+### The situation before
+
+- The accounts were reviewed on **printed statements**, one per company and per year, **reprinted at least twice a month**: either to look at a different set of months, or to start a clean copy for new handwritten notes.
+- Paper cannot compare two years, group a few months, or put both companies side by side. Each of those questions meant another printout.
+- Any question about a figure, what a category includes, why it adds up to that total, what the number was for a given period, meant going to the accountant or the office partner and waiting.
+
+The real cost was not time. It was **dependency**: two of the three owners could only see their own business through a third person.
+
+<a id="is-what-changed"></a>
+
+### What changed
+
+Three views, with the profit figures visible on all of them, and a free text notes box on each page to replace the notes they used to write on the printouts.
+
+| View | The question it answers |
+|:--|:--|
+| **Expenses** | Where the money goes. Every expense account ranked by amount and share |
+| **Exp / Turnover** | What share of what the company earns each group of costs consumes. The better question for deciding whether a cost is sustainable |
+| **Incomes** | Where the money comes from, and how concentrated it is |
+
+<a id="is-four-things-the-accounts-showed"></a>
+
+### Four things the accounts showed
+
+#### 1. The group figure hides two different businesses
+
+Staff costs take **9% of turnover in one company and 36% in the other**. Raw materials flip the other way: **57% against 10%**.
+
+The group's **25.1% EBITDA margin** is an average of two cost structures that have almost nothing in common. An average that hides that much is not telling anyone anything useful, and any decision taken on the group number alone is taken half blind.
+
+#### 2. Income depends almost entirely on one source
+
+**96.6% of all income is a single line:** selling the product.
+
+There is no secondary income to cushion a bad year. That is worth knowing before any decision about pricing, capacity or investment.
+
+#### 3. A €297,000 loss that mostly is not one
+
+The **8th largest expense**, uncollectible receivables, and the **2nd largest income**, a reversal of the same kind of provision, are almost exactly the same figure. Both are booked in December.
+
+Side by side, the net effect is **€27**. Read separately, as they appear in the printed statement, they look dramatic.
+
+#### 4. A question for the accountant, not an answer
+
+**"Deferred taxes" (€439K) ranks above "corporate income tax" (€358K)** in the expense list. For one of the two companies the corporate tax line almost disappears: around 89% of its tax goes through deferred taxes instead.
+
+That may be a legitimate timing difference or a booking habit. It is flagged as a question, not presented as a finding.
+
+<a id="is-what-this-cost-and-what-it-needs"></a>
+
+### What this cost, and what it needs
+
+Built from four accounting exports the company already produces. No new software, no change to how the accountant works.
+
+To go further, one thing has to change: **automate the extraction**, so the view refreshes without someone exporting files by hand.
+
+<a id="is-what-these-figures-are-and-are-not"></a>
+
+### What these figures are and are not
+
+- **Amounts are scaled.** Proportions, ratios and trends are real. The euro amounts are not. This was a condition of publishing the data.
+- **December distorts any partial period.** Corporate tax, inventory adjustments and the bad debt write off are booked once a year, in December. January to November 2025 shows a **25.7% net margin**; the full year shows **19.6%**. Use full years for net income, and read partial ranges as "before tax".
+- **Monthly detail only, and no automatic refresh.** A one off extraction.
+- **One account label is misleading, the figures are not.** "Other finance costs" is a name the accounting system uses for twelve different accounts: one real cost and eleven income lines. So an income appears on screen under a cost name. Everything is classified by its official account code, never by its name, so the totals are right. Renaming those eleven accounts would mean reprocessing and rechecking the whole model, which is why the name was documented instead of changed.
+- **One known open point in the account mapping.** For one company and one account group, the source switches codes partway through the year and the mapping does not reproduce that split. It affects 53 rows. Flagged, not hidden.
+
+---
+
+<sub>*Based on real accounting records from two companies, published with written permission signed and stamped by the company. Amounts were scaled and labels identifying third parties were renamed. A portfolio project, not a system deployed at the company.*</sub>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+---
+
 <a id="co"></a>
 
 ## 🏗️ Consumption
@@ -238,100 +336,4 @@ To go further, one thing has to change at the source: **automate the extraction*
 
 ---
 
-<a id="is"></a>
 
-## 📒 Income Statement
-
-<a href="#is-why-this-existed-as-a-problem">Why this existed as a problem</a> · <a href="#is-the-situation-before">The situation before</a> · <a href="#is-what-changed">What changed</a> · <a href="#is-four-things-the-accounts-showed">Four things the accounts showed</a> · <a href="#is-what-this-cost-and-what-it-needs">What this cost, and what it needs</a> · <a href="#is-what-these-figures-are-and-are-not">What these figures are and are not</a>
-
-**The question this answers:** where does every euro of turnover actually go, in each of the two companies, and what does the group figure hide.
-
-| Net turnover | Companies | Accounts | P&L categories | Period |
-|:-:|:-:|:-:|:-:|:-:|
-| €15.3M | 2 | 93 | 14 | 2024–2025 |
-
----
-
-<a id="is-why-this-existed-as-a-problem"></a>
-
-### Why this existed as a problem
-
-Three people own both companies in the group and are their legal directors. Under Spanish company law they personally sign the annual accounts every year, and are personally responsible for understanding what they sign.
-
-Only one of the three works in the office and handles accounting. The other two run the quarry and the concrete operation. They sign the same documents, carry the same legal exposure, and could not read them on their own.
-
-<a id="is-the-situation-before"></a>
-
-### The situation before
-
-- The accounts were reviewed on **printed statements**, one per company and per year, **reprinted at least twice a month**: either to look at a different set of months, or to start a clean copy for new handwritten notes.
-- Paper cannot compare two years, group a few months, or put both companies side by side. Each of those questions meant another printout.
-- Any question about a figure, what a category includes, why it adds up to that total, what the number was for a given period, meant going to the accountant or the office partner and waiting.
-
-The real cost was not time. It was **dependency**: two of the three owners could only see their own business through a third person.
-
-<a id="is-what-changed"></a>
-
-### What changed
-
-Three views, with the profit figures visible on all of them, and a free text notes box on each page to replace the notes they used to write on the printouts.
-
-| View | The question it answers |
-|:--|:--|
-| **Expenses** | Where the money goes. Every expense account ranked by amount and share |
-| **Exp / Turnover** | What share of what the company earns each group of costs consumes. The better question for deciding whether a cost is sustainable |
-| **Incomes** | Where the money comes from, and how concentrated it is |
-
-<a id="is-four-things-the-accounts-showed"></a>
-
-### Four things the accounts showed
-
-#### 1. The group figure hides two different businesses
-
-Staff costs take **9% of turnover in one company and 36% in the other**. Raw materials flip the other way: **57% against 10%**.
-
-The group's **25.1% EBITDA margin** is an average of two cost structures that have almost nothing in common. An average that hides that much is not telling anyone anything useful, and any decision taken on the group number alone is taken half blind.
-
-#### 2. Income depends almost entirely on one source
-
-**96.6% of all income is a single line:** selling the product.
-
-There is no secondary income to cushion a bad year. That is worth knowing before any decision about pricing, capacity or investment.
-
-#### 3. A €297,000 loss that mostly is not one
-
-The **8th largest expense**, uncollectible receivables, and the **2nd largest income**, a reversal of the same kind of provision, are almost exactly the same figure. Both are booked in December.
-
-Side by side, the net effect is **€27**. Read separately, as they appear in the printed statement, they look dramatic.
-
-#### 4. A question for the accountant, not an answer
-
-**"Deferred taxes" (€439K) ranks above "corporate income tax" (€358K)** in the expense list. For one of the two companies the corporate tax line almost disappears: around 89% of its tax goes through deferred taxes instead.
-
-That may be a legitimate timing difference or a booking habit. It is flagged as a question, not presented as a finding.
-
-<a id="is-what-this-cost-and-what-it-needs"></a>
-
-### What this cost, and what it needs
-
-Built from four accounting exports the company already produces. No new software, no change to how the accountant works.
-
-To go further, one thing has to change: **automate the extraction**, so the view refreshes without someone exporting files by hand.
-
-<a id="is-what-these-figures-are-and-are-not"></a>
-
-### What these figures are and are not
-
-- **Amounts are scaled.** Proportions, ratios and trends are real. The euro amounts are not. This was a condition of publishing the data.
-- **December distorts any partial period.** Corporate tax, inventory adjustments and the bad debt write off are booked once a year, in December. January to November 2025 shows a **25.7% net margin**; the full year shows **19.6%**. Use full years for net income, and read partial ranges as "before tax".
-- **Monthly detail only, and no automatic refresh.** A one off extraction.
-- **One account label is misleading, the figures are not.** "Other finance costs" is a name the accounting system uses for twelve different accounts: one real cost and eleven income lines. So an income appears on screen under a cost name. Everything is classified by its official account code, never by its name, so the totals are right. Renaming those eleven accounts would mean reprocessing and rechecking the whole model, which is why the name was documented instead of changed.
-- **One known open point in the account mapping.** For one company and one account group, the source switches codes partway through the year and the mapping does not reproduce that split. It affects 53 rows. Flagged, not hidden.
-
----
-
-<sub>*Based on real accounting records from two companies, published with written permission signed and stamped by the company. Amounts were scaled and labels identifying third parties were renamed. A portfolio project, not a system deployed at the company.*</sub>
-
-<p align="right"><a href="#top">↑ Back to top</a></p>
-
----
