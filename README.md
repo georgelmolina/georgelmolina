@@ -13,11 +13,29 @@
 
 ⬇️ Choose your view ⬇️<br>
 
-<a href="#career-at-a-glance--3-key-decisions"><img src="https://img.shields.io/badge/RECRUITER_VIEW-4C8C4A?style=for-the-badge&labelColor=4C8C4A" alt="Recruiter view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/georgelmolina?tab=repositories"><img src="https://img.shields.io/badge/IT_VIEW-D97706?style=for-the-badge&labelColor=D97706" alt="IT view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="business.md"><img src="https://img.shields.io/badge/BUSINESS_VIEW-2A7B9B?style=for-the-badge&labelColor=2A7B9B" alt="Business view"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/RECRUITER_VIEW-4C8C4A?style=for-the-badge&labelColor=4C8C4A" alt="Recruiter view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/georgelmolina?tab=repositories"><img src="https://img.shields.io/badge/IT_VIEW-D97706?style=for-the-badge&labelColor=D97706" alt="IT view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="business.md"><img src="https://img.shields.io/badge/BUSINESS_VIEW-2A7B9B?style=for-the-badge&labelColor=2A7B9B" alt="Business view"></a>
 
 </div> <br>
 
 ---        
+<br>
+
+## Projects
+
+3 end-to-end projects on real, anonymized company data.
+
+**Concrete Delivery** — Turns two unstructured Excel workbooks into one clean, anonymized delivery dataset.
+<!-- TODO: one line with a measured result -->
+
+**Income Statement** — Python cleaning pipeline and Power BI P&L dashboard for a two-company group.
+<!-- TODO: one line with a measured result -->
+
+**Consumption** — Standardizes and merges consumption data using a shared cleaning function and product dictionary.
+<!-- TODO: one line with a measured result -->
+
+<br>
+
+---
 <br>
 
 ## Career at a glance & 3 key decisions
@@ -33,12 +51,6 @@
 💡 I'd seen the problems first-hand: orders, fleet and inventory running on messy data.
 
 💡 A portfolio built on real data proves more than another certificate.
-
-<br>
-
-**2026 · Portfolio**
-
-- Built 3 end-to-end projects on real, anonymized company data: Income Statement · Concrete Delivery · Consumption.
 
 <br>
 
