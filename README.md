@@ -43,7 +43,20 @@ Three company owners were signing annual accounts they could not read on their o
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PyYAML](https://img.shields.io/badge/PyYAML-CB171E?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=microsoft&logoColor=black) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+**SQL project**  
+🏗️ Under work
+
 <br>
+
+<div align="center">
+
+Want more detail? Pick the version that fits you.
+
+<a href="it_view.md"><img src="https://img.shields.io/badge/IT_VIEW-D97706?style=for-the-badge&labelColor=D97706" alt="IT view"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="business_view.md"><img src="https://img.shields.io/badge/BUSINESS_VIEW-2A7B9B?style=for-the-badge&labelColor=2A7B9B" alt="Business view"></a>
+
+</div>
+
+</div>
 
 ---
 <br>
