@@ -38,6 +38,8 @@ It sits on one computer. When the CEO or the commercial team want a figure, they
 
 A flat spreadsheet also cannot do the things a commercial decision needs. It cannot compare plants, split a customer by job, rank products by what they actually move, or show how a site's demand evolved over its life. Each of those means redoing the work by hand.
 
+*I worked with the original export. This screenshot keeps its exact structure, layout and colours, but the account names and every figure have been replaced with placeholder values for privacy.*
+
 ![The office spreadsheet: one sheet per month, one column per day, customer and worksite names typed by hand](assets/concrete_delivery_before_excel.png)
 
 <a id="cd-what-changed"></a>
@@ -160,6 +162,10 @@ Only one of the three works in the office and handles accounting. The other two 
 
 The real cost was not time. It was **dependency**: two of the three owners could only see their own business through a third person.
 
+*I worked with the original export. This screenshot keeps its exact structure, layout and colours, but the account names and every figure have been replaced with placeholder values for privacy.*
+
+![The accounting export: a five level hierarchy crammed into one text column, with twelve month columns across](assets/income_statement_before_excel.png)
+
 <a id="is-what-changed"></a>
 
 ### What changed
@@ -171,6 +177,8 @@ Three views, with the profit figures visible on all of them, and a free text not
 | **Expenses** | Where the money goes. Every expense account ranked by amount and share |
 | **Exp / Turnover** | What share of what the company earns each group of costs consumes. The better question for deciding whether a cost is sustainable |
 | **Incomes** | Where the money comes from, and how concentrated it is |
+
+![The Exp / Turnover page of the Power BI model: what share of net turnover each cost category consumes](assets/expenses_and_turnover_page.png)
 
 <a id="is-four-things-the-accounts-showed"></a>
 
@@ -265,6 +273,10 @@ This adds a layer of review exactly where a random physical test cannot reach: a
 
 Three plants, three separate computers, no shared view. The data existed. It was unreachable.
 
+*I worked with the original export. This screenshot keeps its exact structure, layout and colours, but the account names and every figure have been replaced with placeholder values for privacy.*
+
+![The raw plant export: three rows per load, repeated headers in the middle of the data, free text product names](assets/consumption_before_excel.png)
+
 <a id="co-what-changed"></a>
 
 ### What changed
@@ -280,6 +292,8 @@ All three plants in one place, on a copy of the data, so anyone can explore free
 **What counts as an anomaly.** Each load is compared against the usual range of **its own product in its own plant**, not against a fixed threshold invented for the whole company. Each plant runs its own catalogue, 85, 55 and 50 products, and the same product can be made with a different cement in a different plant. One shared yardstick would flag normal production and miss the real deviations.
 
 **What to review first.** Days are scored by combining how many loads were flagged with what share of that day's production they represent, then ranked across five tiers up to Very High. That stops two false alarms at once: a quiet day where one flagged load out of five looks alarming, and a busy day where ten out of two hundred looks worse than it is. Nobody reviews a list of every anomaly. They start at the top.
+
+![The outliers page of the Power BI model: flagged loads by day, with the deviation of each material](assets/outliers_page.png)
 
 <a id="co-four-things-the-data-showed"></a>
 
