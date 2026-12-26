@@ -1,4 +1,4 @@
-# Business view
+# Business View
 
 Three projects built on real company data from a ready mix concrete group. Each one starts with the business problem, says what changed, and ends with what the figures are and are not.
 
