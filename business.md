@@ -38,6 +38,8 @@ It sits on one computer. When the CEO or the commercial team want a figure, they
 
 A flat spreadsheet also cannot do the things a commercial decision needs. It cannot compare plants, split a customer by job, rank products by what they actually move, or show how a site's demand evolved over its life. Each of those means redoing the work by hand.
 
+![The office spreadsheet: one sheet per month, one column per day, customer and worksite names typed by hand](assets/concrete_delivery_before_excel.png)
+
 <a id="cd-what-changed"></a>
 
 ### What changed
@@ -52,6 +54,8 @@ The same data, restructured so that anyone can ask their own questions. Four vie
 | **Map** | Where the jobs are. Design proposal only: the company records no coordinates |
 
 Every view filters to a single day and drills back up to the full two years.
+
+![The customers page of the Power BI model: volume by customer, with the volume bands and the date filter](assets/customers_page.png)
 
 <a id="cd-four-things-the-data-showed"></a>
 
