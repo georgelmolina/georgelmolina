@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Junior Data Engineer
+# Junior Data Analyst
 
 #### L permit · EU citizen
 
