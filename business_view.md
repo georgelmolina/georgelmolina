@@ -12,8 +12,6 @@ Three projects built on real company data from a ready mix concrete group. Each 
 
 ## 🧱 Concrete Deliveries
 
-🚨🚨dependecnia de productos y clientes, es decir, mayor producto/s pedidos son el grueso. y qué clientes concentra que % de las ventas. 🚨🚨
-
 <a href="#cd-the-situation-before">The situation before</a> · <a href="#cd-what-changed">What changed</a> · <a href="#cd-four-things-the-data-showed">Four things the data showed</a> · <a href="#cd-what-this-cost-and-what-it-needs">What this cost, and what it needs</a> · <a href="#cd-what-these-figures-are-and-are-not">What these figures are and are not</a>
 
 **The question this answers:** what did we deliver, to whom, where, from which plant, and what does that tell us about where the money actually comes from.
