@@ -114,3 +114,11 @@ Want more detail? Pick the version that fits you.
 💬 **Languages** · English C1 · Deutsch A2 (studying daily) · Spanish native
 
 </div>
+
+<div align="center">
+
+📍 Bern, Switzerland · Open to relocation
+
+📧 [glmolina.ch@protonmail.com](mailto:glmolina.ch@protonmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/georgelmolina/)
+
+</div>
