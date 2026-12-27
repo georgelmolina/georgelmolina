@@ -4,7 +4,7 @@ Three projects built on real company data from a ready mix concrete group. Each 
 
 <a id="top"></a>
 
-<a href="#cd"><b>🧱 Concrete Deliveries</b></a> · <a href="#is"><b>📒 Income Statement</b></a> · <a href="#co"><b>🏗️ Consumption</b></a>
+<a href="#cd"><b>🧱 Concrete Deliveries</b></a> · <a href="#is"><b>📒 Income Statement</b></a> · <a href="#co"><b>🪨 /💧 Consumption</b></a>
 
 ---
 
@@ -236,7 +236,7 @@ To go further, one thing has to change: **automate the extraction**, so the view
 
 <a id="co"></a>
 
-## 🏗️ Consumption
+## 🪨 /💧 Consumption
 
 <a href="#co-why-this-is-a-business-problem-not-a-technical-one">Why this is a business problem, not a technical one</a> · <a href="#co-the-situation-before">The situation before</a> · <a href="#co-what-changed">What changed</a> · <a href="#co-four-things-the-data-showed">Four things the data showed</a> · <a href="#co-what-this-cost-and-what-it-needs">What this cost, and what it needs</a> · <a href="#co-what-these-figures-are-and-are-not">What these figures are and are not</a>
 
