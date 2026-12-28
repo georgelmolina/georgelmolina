@@ -8,7 +8,7 @@
 
 ### Concrete · Cement & Aggregates · Construction
 
-### End-to-end pipelines on real, messy business data, from raw records to clean dashboards.
+### I've scheduled the orders and dispatched the trucks behind the data I now clean. My dashboard showed that the 16% of customers who load from more than one plant are 64.5% of the volume.
 <br>
 
 ⬇️ Choose your view ⬇️<br>
