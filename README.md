@@ -46,9 +46,6 @@ Three company owners were signing annual accounts they could not read on their o
 **SQL project**  
 🏗️ working
 
-**ERP concept walkthrough**
-Comming 2027
-
 <br>
 
 <div align="center">
