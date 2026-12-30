@@ -18,7 +18,7 @@ Two hand typed Excel workbooks reshaped from wide to long, 1,281 customer spelli
 
 The bridge between the two concrete projects. It takes the cleaned consumption dataset and the delivery product catalogue, reconciles the product names across both, and exports the two tables that feed the Power BI models.
 
-It is also where one specific question gets answered: **which deliveries came from a plant the consumption records do not cover.**
+🚨🚨 PONER POR QUÉ ES IMPORTANTE ESTE PROYECTO Y PARA QUÉ SE HACE 🚨🚨
 
 ---
 
