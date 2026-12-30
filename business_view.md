@@ -299,7 +299,7 @@ All three plants in one place, on a copy of the data, so anyone can explore free
 | **1 Metric · 3 Plants** | The same measure across all three plants at once, so recipe and mix differences show on one screen |
 | **Outliers** | Which loads fell outside their own normal, which days to review first, and what exactly deviated, material by material |
 
-**What counts as an anomaly.** Each load is compared against the usual range of **its own product in its own plant**, not against a fixed threshold invented for the whole company. Each plant runs its own catalogue, 85, 55 and 50 products, and the same product can be made with a different cement in a different plant. One shared yardstick would flag normal production and miss the real deviations.
+**What counts as an anomaly.** Each load is compared against the usual range of **its own product in its own plant**, not against a fixed threshold invented for the whole company. Each plant runs its own catalogue, 84, 54 y 49 products, and the same product can be made with a different cement in a different plant. One shared yardstick would flag normal production and miss the real deviations.
 
 **What to review first.** Days are scored by combining how many loads were flagged with what share of that day's production they represent, then ranked across five tiers up to Very High. That stops two false alarms at once: a quiet day where one flagged load out of five looks alarming, and a busy day where ten out of two hundred looks worse than it is. Nobody reviews a list of every anomaly. They start at the top.
 
@@ -323,11 +323,11 @@ That is not 22% of loads being defective. It is 22% of loads worth a second look
 
 #### 3. One product does not fail like the others
 
-**HM-20-B-20 produces around 2.6 flagged materials per affected load.** A comparable product, on a near identical number of loads, produces around 1.4.
+** HM-20-B-20 produces around 2.6 flagged materials per affected load** A comparable product with almost the same number of affected loads, 715 against 707, produces around 1.4.
 
 When this one goes wrong, it goes wrong on several materials at once. That is the signature of a systematic dosing problem, not of isolated incidents, and it is a concrete starting point for production.
 
-Over half of all anomalies across the whole dataset, **53.4%, are in the admixtures**, which narrows where to look again.
+Across the whole dataset the largest share of anomalies sits in the aggregates: 34.3%, affecting 1,965 of the 4,405 loads that carry any flag. Admixtures come second at 25.8% and cements third at 25.6%. No single family accounts for half, so the aggregates are where to look first rather than where to look only.
 
 #### 4. The same product is made with different cements in different plants
 
@@ -335,7 +335,7 @@ HA-25-B-20 uses around 2,813 tonnes of one cement at one plant and none at anoth
 
 Investigated, this turned out to be a **traceability problem, not a recipe deviation**: it is the same cement type, 42.5 R, but the plant software is not configured to record consistently which silo holds which cement. Worth unifying, both so the figures stay comparable and so an audit reads cleanly.
 
-The plants also turned out not to be interchangeable: they do not run the same catalogue at different scale. One plant's top product does not appear among the top three of either other plant. That matters for planning if one plant ever has to cover for another.
+The plants also turned out not to be interchangeable, though not uniformly. They share one product and little else: HA-25-B-20, the largest product by volume across the company, is in the top three at every plant. Beyond it the catalogues diverge, and each of the two smaller plants has a top product that appears nowhere in the other plants' top three. If one plant ever has to cover for another, the shared product transfers and the specialities do not.
 
 <a id="co-what-this-cost-and-what-it-needs"></a>
 
