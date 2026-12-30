@@ -20,7 +20,7 @@ Three projects built on real company data from a ready mix concrete group. Each 
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 9,012 | 154,731 m³ | ~€15.5M | 762 | 2,142 jobs | 109 |
 
-<sub>Period 2024–2025. Euro figures throughout are volume valued at an average €100 per m³. They show relative size, not invoiced revenue.</sub>
+<sub> Period 2024–2025. One record is a day's total for one job, one product and one plant — not a single load, which the source never separates out. Volume is concrete products; a further 292 t of aggregates is recorded by weight and excluded. Euro figures throughout are volume valued at an average €100 per m³. They show relative size, not invoiced revenue.</sub>
 
 ---
 
@@ -85,13 +85,24 @@ Every product on file carries a cost: formulation, silo space, training, the cha
 
 The **121 who use two or more plants** are **64.5%**, around **€10M**, which averages **€82,000 per customer**.
 
-**A multi plant customer is worth roughly ten times a single plant one.** They are not simply bigger: they have more sites, more continuity and less reason to switch supplier for a single job. That is a ready made criterion for commercial priority, and it is invisible in the spreadsheet.
+**A multi plant customer is worth roughly ten times a single plant one.** They are not simply bigger: they run more sites, which the data shows. Whether that also means more continuity and less reason to switch for a single job is a reasonable reading, not something these records can confirm. That is a ready made criterion for commercial priority, and it is invisible in the spreadsheet.
 
-#### 4. The second billing company is one product in one plant
+#### 4. The business grew while most of its customers left
 
-The group bills through two companies. One of them is a single plant selling a single premium item, a self levelling compound, to three customers: **279 m³ across 34 active days in two years**. The other is everything else.
+Volume rose from 74,315 m³ in 2024 to 80,417 m³ in 2025, around €610,000 more at €100 per m³. Over the same two years the active customer count fell from 536 to 448.
 
-Low rotation by design, but it means any comparison framed as "our two companies" is really one company and a niche line. Worth knowing before building a report around that split.
+Only 222 of 2024's 536 customers bought again in 2025. On its own that is a 41% retention rate, which would be alarming. Split by size, it is a different story:
+
+The 84 customers who took 10 m³ a month or more in 2024 were 84% of that year's volume, around €6.3M. 71 of them came back: 85%.
+The 452 who took less were 16% of volume, around €1.2M. 151 came back: 33%.
+
+The churn is almost entirely in the tail, where the money is not. Of the 314 customers who did not return, 301 came from the small group. The 13 larger accounts that were lost took 2,684 m³ with them, around €268,000 real, but a fraction of the €610,000 the year gained.
+
+Meanwhile 226 new customers appeared in 2025, more than replacing the 314 who left in count, and the 222 who stayed delivered 86% of the year's volume.
+
+Two things follow. First, this is a business with a stable core and a revolving edge: the small accounts are one-off jobs a slab, an extension and they were never going to repeat. Chasing them with retention effort would be spending on a pattern that is structural, not a leak. Second, the list of accounts worth defending is short enough to name: 84 customers, averaging 745 m³ a year each, around €74,500. Losing one of them costs roughly what thirty small accounts bring in.
+
+That is a commercial priority the spreadsheet could never produce, because it needs the same customer tracked across two years, grouped by size, and the office file has neither grouping nor a view across months.
 
 <a id="cd-what-this-cost-and-what-it-needs"></a>
 
@@ -116,6 +127,7 @@ Said plainly, because a number used for a decision should come with its limits:
 - **Jobs in the same town can merge.** Every worksite figure is calculated per customer and site, which separates different customers but not two jobs the same customer ran in the same town.
 - **Intensity, m³ per day, flatters short jobs.** 57% of jobs received concrete on a single day, so their rate is the whole load. Read it next to duration.
 - **Which company billed a delivery is inferred, not recorded.** One plant is certain, some rows are marked by the office, and the rest comes from matching against consumption records. Any split by company carries that caveat.
+- **The second billing company is one product in one plant. A premium self levelling compound sold to three customers, 279 m³ over 34 active days in two years. Any comparison between the two companies is really one company and a niche line.**
 - **Customer volume bands are fixed across the full two years**, so narrowing the date range moves every figure except the band a customer sits in.
 - **Two plants in one zone cannot be separated**, because the source never records which of them loaded.
 - **Customer and worksite names are pseudonyms** in everything published. Volumes, dates, products and plants are unmodified.
