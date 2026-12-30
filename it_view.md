@@ -14,6 +14,14 @@ Two hand typed Excel workbooks reshaped from wide to long, 1,281 customer spelli
 
 ---
 
+### [Consumption and Product Export Preparation](https://github.com/georgelmolina/consumption_and_product_export_preparation)
+
+The bridge between the two concrete projects. It takes the cleaned consumption dataset and the delivery product catalogue, reconciles the product names across both, and exports the two tables that feed the Power BI models.
+
+It is also where one specific question gets answered: **which deliveries came from a plant the consumption records do not cover.**
+
+---
+
 ### [Consumption](https://github.com/georgelmolina/consumption-data-pipeline)
 
 Six plant exports cleaned by one shared function, 173 free text product names mapped to 108, and a Power BI model that compares every load against the normal range of its own product and its own plant.
