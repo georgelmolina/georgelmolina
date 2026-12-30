@@ -29,7 +29,7 @@ Published with written permission.  No sample datasets.
 </div>
 
 **Concrete Delivery.**  
-Two years of hand typed delivery notes, 9,012 loads and 762 customers, turned into one clean dataset and a Power BI model. It showed that the 16% of customers who load from more than one plant are 64.5% of the volume.
+Two years of hand typed delivery notes, 9,012 daily loads and 762 customers, turned into one clean dataset and a Power BI model. It showed that the 16% of customers who load from more than one plant are 64.5% of the volume.
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white) ![PyYAML](https://img.shields.io/badge/PyYAML-config--driven-CB171E) ![pytest](https://img.shields.io/badge/pytest-65_tests-0A9EDC?logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![VS Code](https://img.shields.io/badge/VS_Code-editor-007ACC?logo=visualstudiocode&logoColor=white) ![Copilot](https://img.shields.io/badge/Copilot-code_assist-000000?logo=githubcopilot&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-assistant-D97757?logo=anthropic&logoColor=white)
 
