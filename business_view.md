@@ -16,7 +16,7 @@ Three projects built on real company data from a ready mix concrete group. Each 
 
 **The question this answers:** what did we deliver, to whom, where, from which plant, and what does that tell us about where the money actually comes from.
 
-| Deliveries | Volume | Approx. value | Customers | Worksites | Products |
+| Records | Volume | Approx. value | Customers | Worksites | Products |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | 9,012 | 154,731 m³ | ~€15.5M | 762 | 2,142 jobs | 109 |
 
@@ -342,7 +342,7 @@ To go further, one thing has to change at the source: **automate the extraction*
 - **This flags candidates, not verdicts.** A flagged load can be a dosing deviation, or a sensor or recording error. What the data gives you is which load, which day and which material to check first, instead of reviewing hundreds blind.
 - **Billing volume does not reconcile with consumption volume.** The billing figures run 5.7% to 16.3% higher, and the gap is not yet explained. These figures should not be placed next to billing figures until it is.
 - **One off extraction, no automatic refresh.**
-- **67 identical rows remain.** They look like separate deliveries sharing a date, plant, product and dosing, and cannot be told apart because the delivery note number was dropped during cleaning.
+- **67 identical rows remain.** They look like separate records sharing a date, plant, product and dosing, and cannot be told apart because the delivery note number was dropped during cleaning.
 
 ---
 
