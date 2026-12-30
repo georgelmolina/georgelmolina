@@ -34,7 +34,7 @@ Two years of hand typed delivery notes, 9,012 daily loads and 762 customers, tur
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white) ![PyYAML](https://img.shields.io/badge/PyYAML-config--driven-CB171E) ![pytest](https://img.shields.io/badge/pytest-65_tests-0A9EDC?logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?logo=githubactions&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![VS Code](https://img.shields.io/badge/VS_Code-editor-007ACC?logo=visualstudiocode&logoColor=white) ![Copilot](https://img.shields.io/badge/Copilot-code_assist-000000?logo=githubcopilot&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-assistant-D97757?logo=anthropic&logoColor=white)
 
 **Income Statement.**  
-Three company owners were signing annual accounts they could not read on their own. A Python pipeline and a P&L dashboard replaced the printed statements, and revealed that the group's single margin hides two businesses: staff costs take 9% of turnover in one company and 36% in the other.  
+Three company owners were signing annual accounts they could not understand on their own. A Python pipeline and a P&L dashboard replaced the printed statements, and revealed that the group's single margin hides two businesses: staff costs take 9% of turnover in one company and 36% in the other.  
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-data_prep-217346?logo=microsoftexcel&logoColor=white) ![SAGE](https://img.shields.io/badge/SAGE-source-00D639) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![Claude](https://img.shields.io/badge/Claude-pipeline_code-D97757?logo=anthropic&logoColor=white)
 
@@ -44,7 +44,10 @@ Three company owners were signing annual accounts they could not read on their o
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white) ![PyYAML](https://img.shields.io/badge/PyYAML-config--driven-CB171E) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![VS Code](https://img.shields.io/badge/VS_Code-editor-007ACC?logo=visualstudiocode&logoColor=white) ![Copilot](https://img.shields.io/badge/Copilot-code_assist-000000?logo=githubcopilot&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-assistant-D97757?logo=anthropic&logoColor=white)
 
 **SQL project**  
-🏗️ working
+🏗️ Currently in progress.
+
+![SQL](https://img.shields.io/badge/SQL-queries-336791)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
 
 <br>
 
