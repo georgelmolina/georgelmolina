@@ -111,7 +111,7 @@ Want more detail? Pick the version that fits you.
 
 <div align="center">
 
-💬 **Languages** · English C1 · Deutsch A2 · Spanish native
+💬 **Languages** · English C1 · Deutsch A2 · Spanish Native
 
 </div>
 
