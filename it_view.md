@@ -18,7 +18,7 @@ Two hand typed Excel workbooks reshaped from wide to long, 1,281 customer spelli
 
 The bridge between the two concrete projects. It takes the cleaned consumption dataset and the delivery product catalogue, reconciles the product names across both, and exports the two tables that feed the Power BI models.
 
-The consumption dataset records every load produced at the plants it covers, so a product that never appears there was not produced at any of them. The delivery did happen, so it came from a plant outside that coverage. Those rows, 29 products across 798 rows, are recoded P_A → P_A3 and P_B1 → P_B2.
+The consumption dataset records every load produced at the plants it covers, so a product that never appears there was not produced at any of them. The delivery did happen, so it came from a plant outside that coverage. Those rows, 27 products across 764 rows, are recoded P_A → P_A3 and P_B1 → P_B2.
 
 ---
 
