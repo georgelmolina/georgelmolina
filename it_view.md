@@ -1,8 +1,8 @@
 # IT View
 
-Three repositories. Each one holds the pipeline, the Power BI model and a README that explains the design decisions and the limitations.
+Three repositories. Each one holds a README with the pipeline, the Power BI model, the design decisions and the limitations.
 
-All three run on real company data, published with written permission. Names are pseudonymised, amounts are scaled where the owner required it, and every README says which.
+All three run on real company data, published partially with a full written permission. Names are pseudonymised, amounts are scaled where the owner required it.
 
 ---
 
@@ -18,7 +18,7 @@ Two hand typed Excel workbooks reshaped from wide to long, 1,281 customer spelli
 
 The bridge between the two concrete projects. It takes the cleaned consumption dataset and the delivery product catalogue, reconciles the product names across both, and exports the two tables that feed the Power BI models.
 
-The consumption dataset records every load produced at the plants it covers, so a product that never appears there was not produced at any of them. The delivery did happen, so it came from a plant outside that coverage. Those rows, 27 products across 764 rows, are recoded P_A → P_A3 and P_B1 → P_B2.
+**Start here for the reconciliation.** The two datasets have different granularity: a delivery row is a daily total per product, customer and worksite, while a consumption row is a single truck load. There is no key that pairs one row with another, so the product name is the only thing they share. That constraint is what forces the rule to classify whole products instead of individual loads, and it is why the result, 27 products across 764 rows, is an approximation rather than a measurement.
 
 ---
 
