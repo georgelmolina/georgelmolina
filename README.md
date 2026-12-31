@@ -70,27 +70,27 @@ Want more detail? Pick the version that fits you.
 
 </div>
 
-**2027 · next step**
+**2027**
 - Looking to join a data, innovation or digitalisation team in concrete, its suppliers or construction sector.
 
 <br>
 
-🎯 **Decision:** turn what I learned on site into data projects.  
-💡 I'd seen the problems first-hand: orders, fleet and inventory running on messy data.  
+💡 I'd seen the problems first-hand: orders, fleet and inventory running on messy data, tedious accounting consultations.
 💡 A portfolio built on real data proves more than another certificate.
+🎯 **Key decision 2026** -> Turn what I learned on site into data projects.  
 
 <br>
 
 **2024–2026 · Dispatch and operations**
 - Supported order intake, order tracking and fleet dispatch.
-- Owned the purchase of two machines, a wheel loader and an excavator, plus a workshop van, two of them sourced abroad.
+- In charge of the search and purchase process of two machines, a loader and an excavator, as well as a workshop van, two of them of foreign origin.
 - Managed consumables and workshop inventory: fuel, AdBlue, oils, additives and spare parts.
 
 <br>
 
-🎯 **Decision:** learn a business from the inside.  
-💡 The market wanted people with solid skills and hands-on experience with real, broken databases, not the generic, basic training detached from real problems that master's programmes and bootcamps had been selling since 2019.  
-💡 I knew AI would change the sector radically.
+💡 The market wanted people with hands-on experience with real, broken databases, not the generic training far from real problems.
+💡 AI would change the sector radically.
+🎯 **Key decision 2024** -> Experience and learn about a business from the inside.
 
 <br>
 
@@ -100,15 +100,15 @@ Want more detail? Pick the version that fits you.
 
 <br>
 
-🎯 **Decision:** train in data analytics.  
 💡 I found out I could work with statistics outside academia.  
 💡 The exam came once a year. With data, my progress depended on what I built, not on one exam.
+🎯 **Key decision 2020** Enrollment in the Data Analytics master's program.
 
 <br>
 
 **2018–2021 · Psychology period**  
-- Co-therapist in family conflict resolution: keeping tense conversations calm and productive.  
-- Prepared for Spain's clinical psychology specialist exam: 1 in 23 pass, one 4-hour attempt a year.
+- Co-therapist in family conflict resolution: Co-therapist in family conflict resolution: worked with families in long-running conflict, shifting entrenched positions into effective communication.
+- Prepared for Spain's clinical psychology specialist exam: 1 in 23 pass, one 4-hour exam attempt a year.
 
 ---
 
