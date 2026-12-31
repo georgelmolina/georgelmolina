@@ -96,7 +96,10 @@ Only 222 of 2024's 536 customers bought again in 2025. On its own that is a 41% 
 
 Meanwhile 226 new customers appeared in 2025, more than replacing the 314 who left in count, and the 222 who stayed delivered 86% of the year's volume.
 
-Two things follow. First, this is a business with a stable core and a revolving edge: the small accounts are one-off jobs, a slab or an extension and they were never going to repeat. Chasing them with retention effort would be spending on a pattern that is structural, not a leak. Second, the list of accounts worth defending is short enough to name: 84 customers, averaging 745 m³ a year each, around €74,500. Losing one of them costs roughly what thirty small accounts bring in.
+Two things follow.  
+- First, this is a business with a stable core and a revolving edge: the small accounts are one-off jobs, a slab or an extension and they were never going to repeat. Chasing them with retention effort would be spending on a pattern that is structural, not a leak.  
+
+- Second, the list of accounts worth defending is short enough to name: 84 customers, averaging 745 m³ a year each, around €74,500. Losing one of them costs roughly what thirty small accounts bring in.
 
 That is a commercial priority the spreadsheet could never produce, because it needs the same customer tracked across two years, grouped by size, and the office file has neither grouping nor a view across months.
 
