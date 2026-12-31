@@ -108,7 +108,7 @@ Want more detail? Pick the version that fits you.
 <br>
 
 **2018–2021 · Psychology period**  
-- Co-therapist in family conflict resolution: Co-therapist in family conflict resolution: worked with families in long-running conflict, shifting entrenched positions into effective communication.
+- Co-therapist in family conflict resolution: Co-therapist in family conflict resolution: worked with families in long-running conflict, shifting fixed positions into effective communication.
 - Prepared for Spain's clinical psychology specialist exam: 1 in 23 pass, one 4-hour exam attempt a year.
 
 ---
