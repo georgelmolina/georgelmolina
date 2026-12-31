@@ -43,7 +43,7 @@ Three company owners were signing annual accounts they could not understand on t
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2.4-013243?logo=numpy&logoColor=white) ![PyYAML](https://img.shields.io/badge/PyYAML-config--driven-CB171E) ![Power BI](https://img.shields.io/badge/Power_BI-DAX-F2C811) ![VS Code](https://img.shields.io/badge/VS_Code-editor-007ACC?logo=visualstudiocode&logoColor=white) ![Copilot](https://img.shields.io/badge/Copilot-code_assist-000000?logo=githubcopilot&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-assistant-D97757?logo=anthropic&logoColor=white)
 
-**SQL (MySQL)**. Currently in progress 🏗️
+**SQL (MySQL)**. Currently in progress 🏗️  
  Window functions, CTEs and views, joins and multi-table data integration, subqueries, DDL (table creation, constraints, indexing), entity-relationship modeling.
 
 ![SQL](https://img.shields.io/badge/SQL-queries-336791)
