@@ -76,7 +76,7 @@ Want more detail? Pick the version that fits you.
 <br>
 
 💡 I'd seen the problems first-hand: orders, fleet and inventory running on messy data, tedious accounting consultations.
-💡 A portfolio built on real data proves more than another certificate.
+💡 A portfolio built on real data proves more than another certificate.  
 🎯 **Key decision 2026** -> Turn what I learned on site into data projects.  
 
 <br>
@@ -89,7 +89,7 @@ Want more detail? Pick the version that fits you.
 <br>
 
 💡 The market wanted people with hands-on experience with real, broken databases, not the generic training far from real problems.
-💡 AI would change the sector radically.
+💡 AI would change the sector radically.  
 🎯 **Key decision 2024** -> Experience and learn about a business from the inside.
 
 <br>
@@ -101,7 +101,7 @@ Want more detail? Pick the version that fits you.
 <br>
 
 💡 I found out I could work with statistics outside academia.  
-💡 The exam came once a year. With data, my progress depended on what I built, not on one exam.
+💡 The exam came once a year. With data, my progress depended on what I built, not on one exam.  
 🎯 **Key decision 2020** Enrollment in the Data Analytics master's program.
 
 <br>
