@@ -8,7 +8,7 @@
 
 ### Concrete · Cement & Aggregates · Construction
 
-#### I've scheduled the orders and dispatched the trucks behind the data I now clean. My dashboard showed that the 16% of customers who load from more than one plant are 64.5% of the volume.
+#### I've scheduled the orders and dispatched the trucks behind the data I now turn into pipelines and dashboards. A 41% customer retention rate looked alarming until I split it by size: 85% of the customers who carry the volume came back, and the churn was almost entirely in the tail.
 <br>
 
 ⬇️ Choose your view ⬇️<br>
